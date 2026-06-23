@@ -1,0 +1,15 @@
+# Qt Creator / CMake build artifacts
+build*/
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+*.user
+*.user.*
+.qtc_clangd/
+
+# Qt Creator config
+.qtcreator/
+
+# OS
+.DS_Store
+Thumbs.db

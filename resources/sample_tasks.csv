@@ -1,0 +1,4 @@
+id,title,description,category,tags,status,priority,due_date,created_at,updated_at,completed_at,estimate_minutes,progress,parent_id
+1,Làm bài OOP (Qt),"Nâng cấp project lên Qt 6, dùng CSV + search không dấu.",Học tập,oop;qt;csv,TODO,5,10/01/2026,1767868256,1767871856,,120,0,
+2,Viết báo cáo,Tóm tắt kiến trúc + pattern + hướng dẫn chạy.,Học tập,report;viet,DOING,4,08/01/2026,1767870056,1767874256,,90,40,
+3,Nộp bài,Đã nộp trên LMS.,Trường,submit;deadline,DONE,3,,1767865456,1767874456,1767874456,10,100,
